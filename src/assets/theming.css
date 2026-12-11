@@ -2,6 +2,16 @@
 @import "@catppuccin/tailwindcss/macchiato.css";
 @import "@fontsource-variable/radio-canada/wght.css";
 
+@layer base {
+    ol, ul, menu {
+        list-style: disc inside;
+    }
+    :where(main ol, main ul) {
+      margin-inline-start: 0;
+      padding-inline-start: 16px;
+    }
+}
+
 /* Font choice */
 /* TODO: Does this make sense? I might want to find something a little more brand-adjacent */
 :root {

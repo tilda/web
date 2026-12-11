@@ -4,7 +4,7 @@
         for work-related inquiries: <a href="mailto:hireme@til.pm">hireme@til.pm</a>
         <hr>
         otherwise, you can usually find me hanging around any of these:
-        <ol>
+        <ol class="list-none indent-0 ps-0">
             <li v-for="contact in contacts" :key="contact">
                 <ContactMethod :url="contact.url" :icon="contact.icon"></ContactMethod>
             </li>

@@ -14,7 +14,7 @@
             </span>
         </p>
         <h2>things i like working with</h2>
-        <ol class="list-disc">
+        <ol>
             <li>
                 <b>frontend design:</b> to me, working with frontend feels like getting into painting without actually
                 having to work with messy inks or clean up anything. seeing visual ideas come to life in the browser
@@ -39,7 +39,7 @@
             </li>
         </ol>
         <h2>hobbies</h2>
-        <ol class="list-disc">
+        <ol>
             <li><b>computers</b> (first and foremost)</li>
             <li>anime, mainly slice of life</li>
             <li>electronic music</li>
@@ -84,27 +84,18 @@
             fun fact: i do not know japanese
         </p>
         <h2>my professional career</h2>
-        <ol class="list-disc">
-            <li>
-                currently, i don't hold formal experience in IT, so I am currently looking for <b>entry-level</b>
-                roles.<br>
-                if you're scouting to fill a role and think i'd be a good fit: please
-                <router-link to="/contact">get in touch!</router-link>
-            </li>
-            <li>
-                certifications i currently hold:
-                <ol class="list-disc indent-4">
-                    <li><i>CompTIA Security+</i> (August 2025)</li>
-                    <li><i>CompTIA A+</i> (August 2026)</li>
-                </ol>
-            </li>
-            <li>
-                certifications i am planning to take:
-                <ol class="list-disc indent-4">
-                    <li><i>CompTIA Network+</i> (voucher in hand, need to study!)</li>
-                </ol>
-            </li>
+        currently, i don't hold formal experience in IT, so I am currently looking for <b>entry-level</b>
+        roles.<br>
+        if you're scouting to fill a role and think i'd be a good fit: please
+        <router-link to="/contact">get in touch!</router-link><br>
+
+        i currently hold the following certifications:
+        <ol>
+            <li><i>CompTIA Security+</i> (August 2025)</li>
+            <li><i>CompTIA A+</i> (August 2026)</li>
         </ol>
+
+        additionally, i am currently studying for <i>CompTIA Network+</i>.
     </div>
 </template>
 
