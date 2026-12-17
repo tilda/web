@@ -22,7 +22,7 @@
         "postcss": "^8",
         "simple-icons": "^16.8.0",
         "tailwindcss": "^4",
-        "vue": "^3.2.13",
+        "vue": "^3.5.47",
         "vue-router": "^4.0.3"
     },
     "devDependencies": {
